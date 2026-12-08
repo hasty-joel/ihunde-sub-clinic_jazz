@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 260" fill="none" role="img" aria-labelledby="logo-title">
+  <title id="logo-title">Ntinda Hospital Limited Official Logo</title>
+  <defs>
+    <linearGradient id="nhlBlue" x1="60" y1="44" x2="270" y2="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d3b6e"/>
+      <stop offset="100%" stop-color="#1458a3"/>
+    </linearGradient>
+    <linearGradient id="bgWash" x1="0" y1="0" x2="680" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f7fbff"/>
+      <stop offset="55%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#eff6fd"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Crisp card surface & hairline frame -->
+  <rect x="2" y="2" width="676" height="256" rx="12" fill="url(#bgWash)"/>
+  <rect x="20" y="20" width="640" height="220" rx="6" stroke="#124682" stroke-opacity="0.24" stroke-width="2"/>
+
+  <!-- Subtle molecular background accent matching original emblem -->
+  <g stroke="#38a3e0" stroke-width="1.5" opacity="0.16">
+    <path d="M214 52l22 13v26l-22 13-22-13V65l22-13z"/>
+    <path d="M236 65l26-15M214 104v28M192 65l-24-14"/>
+    <circle cx="262" cy="50" r="5" fill="#ffffff"/>
+    <circle cx="214" cy="132" r="5" fill="#ffffff"/>
+  </g>
+
+  <!-- NHL Monogram (N diagonal + shared H/L stems) -->
+  <path d="M84 68 L130 144 L130 68 L154 68 L154 105 L196 105 L196 68 L220 68 L220 145 L268 145 L268 167 L196 167 L196 126 L154 126 L154 167 L126 167 L84 98 Z" fill="url(#nhlBlue)"/>
+
+  <!-- Syringe forming the left stem of N -->
+  <g>
+    <!-- Plunger handle & rod -->
+    <rect x="61" y="40" width="26" height="6" rx="2" fill="#0d3b6e"/>
+    <rect x="70" y="45" width="8" height="17" fill="#0d3b6e"/>
+    <!-- Finger flange -->
+    <rect x="54" y="61" width="40" height="5.5" rx="2.5" fill="#0d3b6e"/>
+    <!-- Syringe barrel -->
+    <rect x="61" y="66.5" width="26" height="92" rx="2.5" fill="#ffffff" stroke="#0d3b6e" stroke-width="3.5"/>
+    <!-- Calibration tick marks -->
+    <g stroke="#0d3b6e" stroke-width="2" stroke-linecap="round">
+      <line x1="77" y1="77" x2="86" y2="77"/>
+      <line x1="73" y1="86" x2="86" y2="86"/>
+      <line x1="77" y1="95" x2="86" y2="95"/>
+      <line x1="73" y1="104" x2="86" y2="104"/>
+      <line x1="77" y1="113" x2="86" y2="113"/>
+      <line x1="73" y1="122" x2="86" y2="122"/>
+      <line x1="77" y1="131" x2="86" y2="131"/>
+      <line x1="73" y1="140" x2="86" y2="140"/>
+      <line x1="77" y1="149" x2="86" y2="149"/>
+    </g>
+    <!-- Nozzle & needle -->
+    <path d="M68 159h12l-2.5 13h-7z" fill="#0d3b6e"/>
+    <line x1="74" y1="172" x2="74" y2="216" stroke="#0d3b6e" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Vertical divider -->
+  <line x1="296" y1="46" x2="296" y2="214" stroke="#124682" stroke-opacity="0.45" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Wordmark -->
+  <text x="326" y="96" fill="#0e3566" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="4">NTINDA</text>
+  <text x="326" y="152" fill="#0e3566" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="4">HOSPITAL</text>
+  <text x="329" y="196" fill="#1560ad" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="17">LIMITED</text>
+</svg>

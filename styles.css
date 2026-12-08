@@ -287,8 +287,8 @@ h2 em {
 }
 
 .brand-mark {
-  width: 28px;
-  height: 28px;
+  width: 42px;
+  height: 30px;
   color: var(--accent);
   flex-shrink: 0;
 }
