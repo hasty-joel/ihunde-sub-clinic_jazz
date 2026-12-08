@@ -27,6 +27,15 @@
         "email": "ntindahospitallim@gmail.com"
       }
     </script>
+    <script>
+      if ("scrollRestoration" in history) {
+        history.scrollRestoration = "manual";
+      }
+      if (window.location.hash) {
+        history.replaceState(null, "", window.location.pathname + window.location.search);
+      }
+      window.scrollTo(0, 0);
+    </script>
     <link rel="stylesheet" href="styles.css">
     <script src="script.js" defer></script>
   </head>
@@ -53,11 +62,13 @@
           <a href="#patient-resources">Patients</a>
           <a href="#about">About</a>
           <a href="#locations">Location</a>
+          <button class="btn btn-primary nav-book-btn" type="button" data-open-appointment>Book Appointment</button>
         </nav>
 
         <div class="header-actions">
-          <button class="btn btn-primary" type="button" data-open-appointment>Book Appointment</button>
+          <button class="btn btn-primary header-book-btn" type="button" data-open-appointment>Book Appointment</button>
           <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation menu">
+            <span></span>
             <span></span>
             <span></span>
           </button>
@@ -639,6 +650,7 @@
               title="Google Maps showing Ntinda Hospital Limited on Ntinda Kigowa Road in Kampala"
               src="https://maps.google.com/maps?q=Ntinda%20Hospital%20Limited%2C%20Ntinda%20Kigowa%20Road%2C%20Kampala%2C%20Uganda&amp;z=15&amp;output=embed"
               loading="lazy"
+              tabindex="-1"
               referrerpolicy="no-referrer-when-downgrade"
               allowfullscreen>
             </iframe>

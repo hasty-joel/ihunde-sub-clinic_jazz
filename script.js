@@ -1,3 +1,48 @@
+// Prevent browser or embed-triggered autoscroll before first user interaction
+let hasUserInteracted = false;
+const markUserInteracted = () => {
+  hasUserInteracted = true;
+};
+
+["wheel", "touchstart", "pointerdown", "keydown"].forEach((eventName) => {
+  window.addEventListener(eventName, markUserInteracted, { once: true, passive: true });
+});
+
+if ("scrollRestoration" in history) {
+  history.scrollRestoration = "manual";
+}
+window.scrollTo(0, 0);
+
+window.addEventListener("scroll", () => {
+  if (!hasUserInteracted && window.scrollY > 0) {
+    window.scrollTo(0, 0);
+  }
+});
+
+window.addEventListener("load", () => {
+  if (!hasUserInteracted) {
+    window.scrollTo(0, 0);
+  }
+});
+
+// Explicit smooth scrolling for in-page navigation links without mutating URL hash
+document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+  anchor.addEventListener("click", (event) => {
+    const targetId = anchor.getAttribute("href");
+    if (!targetId || targetId === "#") {
+      return;
+    }
+    const target = document.querySelector(targetId);
+    if (!target) {
+      return;
+    }
+    event.preventDefault();
+    hasUserInteracted = true;
+    const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    target.scrollIntoView({ behavior: prefersReducedMotion ? "auto" : "smooth", block: "start" });
+  });
+});
+
 // Mobile navigation drawer
 const menuToggle = document.querySelector(".menu-toggle");
 const navigation = document.querySelector("#primary-navigation");
@@ -15,7 +60,17 @@ if (menuToggle && navigation) {
   });
 
   navigation.addEventListener("click", (event) => {
-    if (event.target instanceof Element && event.target.closest("a")) {
+    if (event.target instanceof Element && event.target.closest("a, button")) {
+      closeMenu();
+    }
+  });
+
+  document.addEventListener("click", (event) => {
+    if (
+      navigation.classList.contains("is-open") &&
+      event.target instanceof Element &&
+      !event.target.closest(".site-header")
+    ) {
       closeMenu();
     }
   });
