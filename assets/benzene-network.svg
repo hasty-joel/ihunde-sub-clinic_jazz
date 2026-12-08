@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" fill="none">
+  <defs>
+    <radialGradient id="atom" cx="30%" cy="25%" r="75%">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset=".2" stop-color="#9ce3ff"/>
+      <stop offset=".58" stop-color="#53b4e5"/>
+      <stop offset="1" stop-color="#1768a5"/>
+    </radialGradient>
+    <linearGradient id="bond" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#4ca7d5"/>
+      <stop offset="1" stop-color="#174f85"/>
+    </linearGradient>
+    <filter id="soft-shadow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3" result="blur"/>
+      <feOffset dy="3" result="offset"/>
+      <feColorMatrix in="offset" type="matrix" values="0 0 0 0 .04 0 0 0 0 0 0 0 0 0 .1 0 0 0 .2 0" result="shadow"/>
+      <feMerge><feMergeNode in="shadow"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <g id="benzene" stroke="url(#bond)" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0-64 55-32 55 32 0 64-55 32-55-32Z" stroke-width="2.4"/>
+      <path d="m-31-31 31-18 31 18M31 27 0 45l-31-18" stroke-width="1.5" opacity=".8"/>
+      <g fill="url(#atom)" stroke="#fff" stroke-opacity=".65" stroke-width="1.2" filter="url(#soft-shadow)">
+        <circle cy="-64" r="10"/><circle cx="55" cy="-32" r="10"/>
+        <circle cx="55" cy="32" r="10"/><circle cy="64" r="10"/>
+        <circle cx="-55" cy="32" r="10"/><circle cx="-55" cy="-32" r="10"/>
+      </g>
+    </g>
+  </defs>
+  <g stroke="url(#bond)" stroke-width="2" opacity=".62">
+    <path d="M215 170h137m-7 12-20-24m144 12h137m-7 12-20-24M324 219l-36 91m18-1 35-82m159 16 35 93m-18 1-32-82m151-7h137m-7 12-20-24M215 590h137m-7 12-20-24m144 12h137m-7 12-20-24M784 390l84-49m-2 18-68 41m-513 8 84 49m-18 4-70-41m301-12 84 49m-18 4-70-41m301-12 84 49m-18 4-70-41"/>
+  </g>
+  <g opacity=".72">
+    <use href="#benzene" x="160" y="170"/>
+    <use href="#benzene" x="410" y="170"/>
+    <use href="#benzene" x="660" y="170"/>
+    <use href="#benzene" x="285" y="390"/>
+    <use href="#benzene" x="535" y="390"/>
+    <use href="#benzene" x="785" y="390"/>
+    <use href="#benzene" x="160" y="610"/>
+    <use href="#benzene" x="410" y="610"/>
+    <use href="#benzene" x="660" y="610"/>
+    <use href="#benzene" x="910" y="610"/>
+  </g>
+</svg>

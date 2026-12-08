@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="240" viewBox="0 0 1800 240" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1800" y2="240" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#c9eafb"/>
+      <stop offset=".28" stop-color="#f6fbfe"/>
+      <stop offset=".72" stop-color="#fff"/>
+      <stop offset="1" stop-color="#c9eafb"/>
+    </linearGradient>
+    <radialGradient id="node" cx="30%" cy="24%" r="80%">
+      <stop stop-color="#fff"/>
+      <stop offset=".25" stop-color="#75c5e8"/>
+      <stop offset="1" stop-color="#398dbb"/>
+    </radialGradient>
+  </defs>
+  <rect width="1800" height="240" fill="url(#sky)"/>
+  <g stroke="#4aa5d2" stroke-width="2" opacity=".28">
+    <path d="m0 62 65 38 66-38 66 38m-132 0v76l66 38 66-38v-76m1450-38 66 38 66-38 66 38m-132 0v76l66 38 66-38v-76"/>
+    <path d="m66 100 66 38m1515-38-65 38"/>
+  </g>
+  <g fill="url(#node)" stroke="#fff" stroke-width="2" opacity=".74">
+    <circle cx="65" cy="100" r="13"/><circle cx="131" cy="62" r="13"/><circle cx="197" cy="100" r="13"/>
+    <circle cx="65" cy="176" r="13"/><circle cx="131" cy="214" r="13"/><circle cx="197" cy="176" r="13"/>
+    <circle cx="1570" cy="100" r="13"/><circle cx="1636" cy="62" r="13"/><circle cx="1702" cy="100" r="13"/>
+    <circle cx="1570" cy="176" r="13"/><circle cx="1636" cy="214" r="13"/><circle cx="1702" cy="176" r="13"/>
+  </g>
+  <g>
+    <path d="M290 34h35v19h-35z" fill="#164b78"/>
+    <path d="M298 53v96c0 12 8 21 18 21s18-9 18-21V53" fill="#eaf7fd" stroke="#164b78" stroke-width="7"/>
+    <path d="M307 69h18v64h-18z" fill="#fff" stroke="#164b78" stroke-width="3"/>
+    <path d="M316 170v28" stroke="#164b78" stroke-width="6" stroke-linecap="round"/>
+    <path d="M310 198h12l-6 15z" fill="#164b78"/>
+    <path d="M286 70h43" stroke="#164b78" stroke-width="7" stroke-linecap="round"/>
+    <text x="342" y="176" fill="#123d70" font-family="Arial, Helvetica, sans-serif" font-size="154" font-weight="800" letter-spacing="-18">NL</text>
+  </g>
+  <path d="M585 37v166" stroke="#65afd2" stroke-width="2" opacity=".75"/>
+  <text x="650" y="117" fill="#123d70" font-family="Arial, Helvetica, sans-serif" font-size="77" font-weight="800" letter-spacing="2">NTINDA HOSPITAL</text>
+  <text x="654" y="174" fill="#287eae" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" letter-spacing="17">LIMITED</text>
+  <path d="M654 194h220" stroke="#69b7dc" stroke-width="3" stroke-linecap="round"/>
+</svg>

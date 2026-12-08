@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 420">
+  <defs>
+    <linearGradient id="panel-a" x2="0" y2="1"><stop stop-color="#d9f0fc"/><stop offset="1" stop-color="#b8def1"/></linearGradient>
+    <linearGradient id="panel-b" x2="0" y2="1"><stop stop-color="#e4f4fb"/><stop offset="1" stop-color="#c5e5f3"/></linearGradient>
+    <linearGradient id="coat" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#eaf4fb"/></linearGradient>
+    <radialGradient id="skin"><stop stop-color="#d99067"/><stop offset="1" stop-color="#99513f"/></radialGradient>
+    <radialGradient id="skin-deep"><stop stop-color="#a96e50"/><stop offset="1" stop-color="#633a32"/></radialGradient>
+    <radialGradient id="skin-warm"><stop stop-color="#c4825d"/><stop offset="1" stop-color="#754439"/></radialGradient>
+    <linearGradient id="scrub" x2="0" y2="1"><stop stop-color="#368cb8"/><stop offset="1" stop-color="#17618e"/></linearGradient>
+    <g id="blue-panel">
+      <circle cx="300" cy="72" r="52" fill="none" stroke="#fff" stroke-width="2" opacity=".55"/>
+      <circle cx="300" cy="72" r="35" fill="none" stroke="#fff" stroke-width="1.5" opacity=".4"/>
+      <path d="M0 315c82-45 130-37 194 4s105 48 166 4v97H0Z" fill="#fff" opacity=".28"/>
+    </g>
+    <g id="doctor-coat">
+      <path d="M79 420c3-83 22-130 78-153l23 30 23-30c56 23 75 70 78 153Z" fill="url(#coat)" stroke="#d4e5ef" stroke-width="3"/>
+      <path d="m151 267 29 30 29-30-10 153h-38Z" fill="#d9f0fa"/>
+      <path d="m150 267 30 30-22 24-19-40m42 16 29-30 17 14-21 40" fill="#fff" stroke="#d3e4ee" stroke-width="2"/>
+      <path d="M142 278v48c0 26 15 39 38 39s38-13 38-39v-28" fill="none" stroke="#285b7e" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="218" cy="340" r="8" fill="#318bb7" stroke="#fff" stroke-width="3"/>
+      <rect x="225" y="320" width="70" height="38" rx="3" fill="#e1f1f8" stroke="#a9cddd" stroke-width="2"/>
+      <text x="260" y="334" fill="#174c73" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" font-weight="700">NTINDA HOSPITAL</text>
+      <text x="260" y="345" fill="#174c73" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" font-weight="700">LIMITED</text>
+    </g>
+    <g id="face">
+      <path d="M122 143c0-57 24-87 58-87s58 30 58 87v25c0 42-25 73-58 73s-58-31-58-73Z" fill="var(--skin)"/>
+      <ellipse cx="121" cy="158" rx="9" ry="15" fill="var(--skin)"/>
+      <ellipse cx="239" cy="158" rx="9" ry="15" fill="var(--skin)"/>
+      <path d="M151 157h11m46 0h11" stroke="#29263a" stroke-width="4" stroke-linecap="round"/>
+      <path d="M162 192c11 9 25 9 36 0" fill="none" stroke="#784238" stroke-width="3" stroke-linecap="round"/>
+      <path d="M180 166v14" stroke="#8c4d3e" stroke-width="2" stroke-linecap="round"/>
+      <path d="M160 235v34m40-34v34" stroke="var(--skin)" stroke-width="20"/>
+    </g>
+  </defs>
+
+  <g transform="translate(0)">
+    <rect width="360" height="420" fill="url(#panel-a)"/><use href="#blue-panel"/>
+    <path d="M118 146c-10-51 9-91 62-91 55 0 73 38 59 92l-16-19-8-31c-24 13-51 15-83 11l-5 38Z" fill="#292638"/>
+    <use href="#face" style="--skin:url(#skin)"/>
+    <use href="#doctor-coat"/>
+    <path d="m168 244 12 20 12-20" fill="#fff" stroke="#c8dce8" stroke-width="2"/>
+  </g>
+
+  <g transform="translate(360)">
+    <rect width="360" height="420" fill="url(#panel-b)"/><use href="#blue-panel"/>
+    <path d="M112 157c-15-69 7-111 67-111 62 0 83 46 66 117l-14 3-5-62c-34 25-70 30-102 21l-1 35Z" fill="#252137"/>
+    <path d="M125 124c-10 42-8 113 12 135l10-17-2-116m83-5c13 51 9 112-11 138l-11-18 4-111" fill="#30233a"/>
+    <use href="#face" style="--skin:url(#skin-deep)"/>
+    <use href="#doctor-coat"/>
+    <path d="M142 157h23m30 0h23m-53 0h30" fill="none" stroke="#31546a" stroke-width="2"/>
+    <circle cx="177" cy="157" r="14" fill="none" stroke="#31546a" stroke-width="2"/>
+    <circle cx="207" cy="157" r="14" fill="none" stroke="#31546a" stroke-width="2"/>
+  </g>
+
+  <g transform="translate(720)">
+    <rect width="360" height="420" fill="url(#panel-a)"/><use href="#blue-panel"/>
+    <path d="M119 150c-9-56 10-93 61-93 53 0 73 37 61 95l-14-20-5-31c-28 15-54 15-86 10l-5 39Z" fill="#29263b"/>
+    <g fill="#29263b">
+      <circle cx="133" cy="83" r="12"/><circle cx="151" cy="66" r="12"/><circle cx="174" cy="58" r="12"/><circle cx="198" cy="61" r="12"/><circle cx="219" cy="73" r="12"/>
+    </g>
+    <use href="#face" style="--skin:url(#skin-warm)"/>
+    <use href="#doctor-coat"/>
+    <path d="M128 179c4 22 17 32 25 34m79-34c-4 22-17 32-25 34" fill="none" stroke="#66382e" stroke-width="2"/>
+  </g>
+
+  <g transform="translate(1080)">
+    <rect width="360" height="420" fill="url(#panel-b)"/><use href="#blue-panel"/>
+    <path d="M118 150c-10-61 8-96 62-96 55 0 75 41 61 98l-15-19-6-32c-25 14-52 15-84 10l-5 39Z" fill="#211e34"/>
+    <g fill="#211e34">
+      <circle cx="128" cy="91" r="13"/><circle cx="145" cy="70" r="13"/><circle cx="169" cy="58" r="13"/><circle cx="194" cy="59" r="13"/><circle cx="218" cy="71" r="13"/><circle cx="234" cy="91" r="13"/>
+      <circle cx="120" cy="111" r="11"/><circle cx="240" cy="111" r="11"/>
+    </g>
+    <use href="#face" style="--skin:url(#skin-deep)"/>
+    <use href="#doctor-coat"/>
+    <path d="M149 157h15m32 0h15" stroke="#29263a" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <g transform="translate(1440)">
+    <rect width="360" height="420" fill="url(#panel-a)"/><use href="#blue-panel"/>
+    <path d="M117 149c-9-58 10-92 63-92 52 0 73 37 61 95l-15-18-6-31c-26 14-54 15-84 10l-5 39Z" fill="#28253b"/>
+    <use href="#face" style="--skin:url(#skin)"/>
+    <path d="M79 420c3-83 22-130 78-153l23 30 23-30c56 23 75 70 78 153Z" fill="url(#scrub)"/>
+    <path d="m151 267 29 30 29-30" fill="none" stroke="#bce9fb" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M142 278v48c0 26 15 39 38 39s38-13 38-39v-28" fill="none" stroke="#d8f4ff" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="218" cy="340" r="8" fill="#78c9ec" stroke="#fff" stroke-width="3"/>
+    <rect x="225" y="320" width="70" height="38" rx="3" fill="#e1f1f8" stroke="#a9cddd" stroke-width="2"/>
+    <text x="260" y="334" fill="#174c73" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" font-weight="700">NTINDA HOSPITAL</text>
+    <text x="260" y="345" fill="#174c73" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" font-weight="700">LIMITED</text>
+  </g>
+</svg>

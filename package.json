@@ -1,0 +1,16 @@
+{
+  "name": "ntinda-hospital-limited",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ntinda Hospital Limited website",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "node --check server.js && node --check script.js",
+    "lint": "node --check server.js && node --check script.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
