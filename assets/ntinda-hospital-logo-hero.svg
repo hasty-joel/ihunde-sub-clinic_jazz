@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 230" fill="none" role="img" aria-labelledby="hero-logo-title">
+  <title id="hero-logo-title">Ntinda Hospital Limited</title>
+  <defs>
+    <linearGradient id="heroNhlBlue" x1="60" y1="30" x2="270" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07254a"/>
+      <stop offset="100%" stop-color="#0e4b8f"/>
+    </linearGradient>
+  </defs>
+
+  <!-- NHL Monogram (N diagonal + shared H/L stems) -->
+  <path d="M84 53 L130 129 L130 53 L154 53 L154 90 L196 90 L196 53 L220 53 L220 130 L268 130 L268 152 L196 152 L196 111 L154 111 L154 152 L126 152 L84 83 Z" fill="url(#heroNhlBlue)"/>
+
+  <!-- Syringe forming the left stem of N -->
+  <g>
+    <rect x="61" y="25" width="26" height="6" rx="2" fill="#07254a"/>
+    <rect x="70" y="30" width="8" height="17" fill="#07254a"/>
+    <rect x="54" y="46" width="40" height="5.5" rx="2.5" fill="#07254a"/>
+    <rect x="61" y="51.5" width="26" height="92" rx="2.5" fill="rgba(255,255,255,0.72)" stroke="#07254a" stroke-width="3.5"/>
+    <g stroke="#07254a" stroke-width="2" stroke-linecap="round">
+      <line x1="77" y1="62" x2="86" y2="62"/>
+      <line x1="73" y1="71" x2="86" y2="71"/>
+      <line x1="77" y1="80" x2="86" y2="80"/>
+      <line x1="73" y1="89" x2="86" y2="89"/>
+      <line x1="77" y1="98" x2="86" y2="98"/>
+      <line x1="73" y1="107" x2="86" y2="107"/>
+      <line x1="77" y1="116" x2="86" y2="116"/>
+      <line x1="73" y1="125" x2="86" y2="125"/>
+      <line x1="77" y1="134" x2="86" y2="134"/>
+    </g>
+    <path d="M68 144h12l-2.5 13h-7z" fill="#07254a"/>
+    <line x1="74" y1="157" x2="74" y2="201" stroke="#07254a" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Vertical divider -->
+  <line x1="296" y1="31" x2="296" y2="199" stroke="#07254a" stroke-opacity="0.55" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Wordmark -->
+  <text x="326" y="81" fill="#07254a" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="4">NTINDA</text>
+  <text x="326" y="137" fill="#07254a" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="4">HOSPITAL</text>
+  <text x="329" y="181" fill="#0d4e96" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="17">LIMITED</text>
+</svg>

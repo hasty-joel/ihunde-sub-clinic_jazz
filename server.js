@@ -25,6 +25,16 @@ app.get("/script.js", (_req, res) => {
   res.sendFile(path.join(__dirname, "script.js"));
 });
 
+app.get("/motion-3d.js", (_req, res) => {
+  res.type("application/javascript");
+  res.sendFile(path.join(__dirname, "motion-3d.js"));
+});
+
+app.get("/favicon.ico", (_req, res) => {
+  res.type("image/svg+xml");
+  res.sendFile(path.join(__dirname, "assets", "favicon.svg"));
+});
+
 app.use((req, res, next) => {
   if (req.method === "GET") {
     return res.sendFile(path.join(__dirname, "index.html"));

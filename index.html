@@ -9,6 +9,10 @@
     <meta property="og:type" content="website">
     <meta property="og:title" content="Ntinda Hospital Limited | Healthcare for Every Generation">
     <meta property="og:description" content="Maternity, child health, outpatient, inpatient and specialist care on Ntinda Kigowa Road, Kampala. Call +256 702 124 827.">
+    <meta property="og:image" content="assets/ntinda-hospital-logo.jpg">
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="shortcut icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="apple-touch-icon" href="assets/ntinda-hospital-logo.jpg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -38,8 +42,10 @@
     </script>
     <link rel="stylesheet" href="styles.css">
     <script src="script.js" defer></script>
+    <script type="module" src="motion-3d.js"></script>
   </head>
   <body>
+    <div class="scroll-progress-bar" aria-hidden="true"></div>
     <a class="skip-link" href="#main">Skip to main content</a>
 
     <header class="site-header" id="top">
@@ -79,44 +85,55 @@
     <main id="main">
       <!-- Hero Section -->
       <section class="hero" id="home">
-        <div class="container hero-grid">
+        <div class="hero-backdrop" aria-hidden="true">
+          <img src="assets/ntinda-hospital-building.png" alt="Exterior view of Ntinda Hospital Limited in Kampala, Uganda" referrerpolicy="no-referrer">
+        </div>
+
+        <div class="container hero-stage">
+          <figure class="hero-logo-card">
+            <p class="hero-welcome"><span class="welcome-bar" aria-hidden="true">|</span> welcome to</p>
+            <h1 class="sr-only">Ntinda Hospital Limited</h1>
+            <img src="assets/ntinda-hospital-logo-hero.svg" alt="Ntinda Hospital Limited official crest and logo" referrerpolicy="no-referrer">
+            <figcaption class="hero-logo-caption">
+              <span>Open 24 Hours</span>
+              <span aria-hidden="true">·</span>
+              <span>Inpatient, Outpatient &amp; Specialist Clinics</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Hospital Introduction & Care Access -->
+      <section class="section intro-band" aria-label="Hospital introduction and care search">
+        <div class="container">
           <div class="hero-content">
-            <p class="kicker">Ntinda Kigowa Road, Kampala <span aria-hidden="true">·</span> 24-Hour Clinical Care</p>
-            <h1>Compassionate care for <em>every generation.</em></h1>
-            <p class="hero-motto">“We care and God heals”</p>
-            <p class="hero-lead">
-              From maternity and newborn care to surgery, general practice, and emergency support, Ntinda Hospital Limited serves individuals and families across Kampala with attentive clinical care.
-            </p>
+            <div class="intro-header">
+              <h2>Ntinda Hospital <em>Limited.</em></h2>
+              <p class="hero-motto">“We care and God heals” <span aria-hidden="true">·</span> Ntinda Kigowa Road, Kampala</p>
+              <p class="hero-lead">
+                Compassionate 24-hour maternity, pediatric, surgical, outpatient, and emergency care for individuals and families across Kampala.
+              </p>
+            </div>
 
-            <form class="care-search" id="care-search-form" role="search">
-              <label class="sr-only" for="care-search">Search doctors, specialties, or treatments</label>
-              <svg class="search-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                <circle cx="11" cy="11" r="7"/>
-                <path d="m20 20-3.5-3.5"/>
-              </svg>
-              <input id="care-search" name="q" type="search" placeholder="Search maternity, pediatrics, surgery, dental..." autocomplete="off">
-              <button type="submit">Find Care</button>
-            </form>
-            <p class="search-status" id="search-status" aria-live="polite">Search 18 listed hospital departments and services.</p>
+            <div class="intro-actions">
+              <form class="care-search" id="care-search-form" role="search">
+                <label class="sr-only" for="care-search">Search doctors, specialties, or treatments</label>
+                <svg class="search-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <circle cx="11" cy="11" r="7"/>
+                  <path d="m20 20-3.5-3.5"/>
+                </svg>
+                <input id="care-search" name="q" type="search" placeholder="Search maternity, pediatrics, surgery, dental..." autocomplete="off">
+                <button type="submit">Find Care</button>
+              </form>
+              <p class="search-status" id="search-status" aria-live="polite">Search 18 listed hospital departments and services.</p>
 
-            <div class="hero-cta-row">
-              <button class="btn btn-primary btn-lg" type="button" data-open-appointment>Request an Appointment</button>
-              <a class="btn btn-secondary btn-lg" href="tel:+256702124827">Call +256 702 124 827</a>
+              <div class="hero-cta-row">
+                <button class="btn btn-primary btn-lg" type="button" data-open-appointment>Request an Appointment</button>
+                <a class="btn btn-secondary btn-lg" href="tel:+256702124827">Call +256 702 124 827</a>
+              </div>
             </div>
           </div>
 
-          <div class="hero-media">
-            <figure class="hero-figure">
-              <img src="assets/ntinda-hospital-building.png" alt="Exterior view of Ntinda Hospital Limited in Kampala, Uganda" referrerpolicy="no-referrer">
-              <figcaption class="hero-caption">
-                <span class="caption-title">Ntinda Hospital Limited</span>
-                <span class="caption-meta">Emergency, Inpatient &amp; Specialist Clinics · Open 24 Hours</span>
-              </figcaption>
-            </figure>
-          </div>
-        </div>
-
-        <div class="container">
           <div class="quick-strip" aria-label="Quick care pathways">
             <a class="quick-item" href="#emergency">
               <div class="quick-icon" aria-hidden="true">
