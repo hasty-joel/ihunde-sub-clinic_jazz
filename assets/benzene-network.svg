@@ -18,7 +18,6 @@
     </filter>
     <g id="benzene" stroke="url(#bond)" stroke-linecap="round" stroke-linejoin="round">
       <path d="M0-64 55-32 55 32 0 64-55 32-55-32Z" stroke-width="2.4"/>
-      <path d="m-31-31 31-18 31 18M31 27 0 45l-31-18" stroke-width="1.5" opacity=".8"/>
       <g fill="url(#atom)" stroke="#fff" stroke-opacity=".65" stroke-width="1.2" filter="url(#soft-shadow)">
         <circle cy="-64" r="10"/><circle cx="55" cy="-32" r="10"/>
         <circle cx="55" cy="32" r="10"/><circle cy="64" r="10"/>

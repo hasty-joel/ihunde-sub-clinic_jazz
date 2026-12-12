@@ -21,7 +21,6 @@
     </filter>
     <g id="benzene" stroke="url(#bond)" stroke-linecap="round" stroke-linejoin="round">
       <path d="M0-64 55-32 55 32 0 64-55 32-55-32Z" stroke-width="2.4"/>
-      <path d="m-31-31 31-18 31 18M31 27 0 45l-31-18" stroke-width="1.5" opacity=".82"/>
       <g fill="url(#atom)" stroke="#fff" stroke-opacity=".7" stroke-width="1.2" filter="url(#soft-shadow)">
         <circle cy="-64" r="9.5"/>
         <circle cx="55" cy="-32" r="9.5"/>
@@ -37,8 +36,6 @@
   <g stroke="url(#bond)" stroke-width="2" stroke-linecap="round" opacity=".56">
     <!-- Horizontal bridges -->
     <path d="M55 0h140M305 0h140M55 440h140M305 440h140M180 220h140M-70 220h140M430 220h140"/>
-    <!-- Double-bond accents -->
-    <path d="M84 8h82M334 8h82M84 448h82M334 448h82M209 228h82M-41 228h82M459 228h82" stroke-width="1.4" opacity=".7"/>
     <!-- Diagonal hexagonal lattice bridges -->
     <path d="M30 52 95 168M220 52 155 168M280 52 345 168M470 52 405 168M95 272 30 388M155 272 220 388M345 272 280 388M405 272 470 388"/>
   </g>

@@ -68,9 +68,8 @@
               <feMergeNode in="SourceGraphic"/>
             </feMerge>
           </filter>
-          <g id="mol-benzene" stroke="url(#mol-bond)" stroke-linecap="round" stroke-linejoin="round">
+          <g id="mol-cyclohexane" stroke="url(#mol-bond)" stroke-linecap="round" stroke-linejoin="round">
             <path d="M0-64 55-32 55 32 0 64-55 32-55-32Z" stroke-width="2.4"/>
-            <path d="m-31-31 31-18 31 18M31 27 0 45l-31-18" stroke-width="1.5" opacity=".82"/>
             <g fill="url(#mol-atom)" stroke="#fff" stroke-opacity=".7" stroke-width="1.2" filter="url(#mol-shadow)">
               <circle cy="-64" r="9.5"/>
               <circle cx="55" cy="-32" r="9.5"/>
@@ -82,7 +81,7 @@
           </g>
         </defs>
 
-        <!-- Stationary covalent lattice bridges outside the ring spin radius -->
+        <!-- Stationary single-bond lattice bridges outside the ring spin radius -->
         <g stroke="url(#mol-bond)" stroke-width="1.85" stroke-linecap="round" opacity=".52">
           <!-- Row y=0 horizontal bridges -->
           <path d="M80 0h90M330 0h90M580 0h90M830 0h90M1080 0h90M1330 0h90"/>
@@ -97,15 +96,6 @@
           <!-- Row y=1100 horizontal bridges -->
           <path d="M-45 1100h90M205 1100h90M455 1100h90M705 1100h90M955 1100h90M1205 1100h90M1455 1100h90"/>
 
-          <!-- Double-bond accents -->
-          <g stroke-width="1.35" opacity=".68">
-            <path d="M96 8h58M346 8h58M596 8h58M846 8h58M1096 8h58M1346 8h58"/>
-            <path d="M-29 228h58M221 228h58M471 228h58M721 228h58M971 228h58M1221 228h58M1471 228h58"/>
-            <path d="M96 448h58M346 448h58M596 448h58M846 448h58M1096 448h58M1346 448h58"/>
-            <path d="M-29 668h58M221 668h58M471 668h58M721 668h58M971 668h58M1221 668h58M1471 668h58"/>
-            <path d="M96 888h58M346 888h58M596 888h58M846 888h58M1096 888h58M1346 888h58"/>
-          </g>
-
           <!-- Diagonal lattice bridges (0 -> 220) -->
           <path d="M40 70 85 150M210 70 165 150M290 70 335 150M460 70 415 150M540 70 585 150M710 70 665 150M790 70 835 150M960 70 915 150M1040 70 1085 150M1210 70 1165 150M1290 70 1335 150M1460 70 1415 150"/>
           <!-- Diagonal lattice bridges (220 -> 440) -->
@@ -118,58 +108,58 @@
           <path d="M40 950 85 1030M210 950 165 1030M290 950 335 1030M460 950 415 1030M540 950 585 1030M710 950 665 1030M790 950 835 1030M960 950 915 1030M1040 950 1085 1030M1210 950 1165 1030M1290 950 1335 1030M1460 950 1415 1030"/>
         </g>
 
-        <!-- In-place rotating benzene rings anchored at their exact centers -->
+        <!-- In-place rotating cyclohexane rings anchored at their exact centers -->
         <g opacity=".82">
           <!-- Row y=0 -->
-          <g transform="translate(0 0)"><use class="ring-spin ring-d1" href="#mol-benzene"/></g>
-          <g transform="translate(250 0)"><use class="ring-spin-rev ring-d2" href="#mol-benzene"/></g>
-          <g transform="translate(500 0)"><use class="ring-spin ring-d3" href="#mol-benzene"/></g>
-          <g transform="translate(750 0)"><use class="ring-spin-rev ring-d4" href="#mol-benzene"/></g>
-          <g transform="translate(1000 0)"><use class="ring-spin ring-d2" href="#mol-benzene"/></g>
-          <g transform="translate(1250 0)"><use class="ring-spin-rev ring-d1" href="#mol-benzene"/></g>
-          <g transform="translate(1500 0)"><use class="ring-spin ring-d5" href="#mol-benzene"/></g>
+          <g transform="translate(0 0)"><use class="ring-spin ring-d1" href="#mol-cyclohexane"/></g>
+          <g transform="translate(250 0)"><use class="ring-spin-rev ring-d2" href="#mol-cyclohexane"/></g>
+          <g transform="translate(500 0)"><use class="ring-spin ring-d3" href="#mol-cyclohexane"/></g>
+          <g transform="translate(750 0)"><use class="ring-spin-rev ring-d4" href="#mol-cyclohexane"/></g>
+          <g transform="translate(1000 0)"><use class="ring-spin ring-d2" href="#mol-cyclohexane"/></g>
+          <g transform="translate(1250 0)"><use class="ring-spin-rev ring-d1" href="#mol-cyclohexane"/></g>
+          <g transform="translate(1500 0)"><use class="ring-spin ring-d5" href="#mol-cyclohexane"/></g>
 
           <!-- Row y=220 -->
-          <g transform="translate(125 220)"><use class="ring-spin-rev ring-d3" href="#mol-benzene"/></g>
-          <g transform="translate(375 220)"><use class="ring-spin ring-d1" href="#mol-benzene"/></g>
-          <g transform="translate(625 220)"><use class="ring-spin-rev ring-d5" href="#mol-benzene"/></g>
-          <g transform="translate(875 220)"><use class="ring-spin ring-d4" href="#mol-benzene"/></g>
-          <g transform="translate(1125 220)"><use class="ring-spin-rev ring-d2" href="#mol-benzene"/></g>
-          <g transform="translate(1375 220)"><use class="ring-spin ring-d3" href="#mol-benzene"/></g>
+          <g transform="translate(125 220)"><use class="ring-spin-rev ring-d3" href="#mol-cyclohexane"/></g>
+          <g transform="translate(375 220)"><use class="ring-spin ring-d1" href="#mol-cyclohexane"/></g>
+          <g transform="translate(625 220)"><use class="ring-spin-rev ring-d5" href="#mol-cyclohexane"/></g>
+          <g transform="translate(875 220)"><use class="ring-spin ring-d4" href="#mol-cyclohexane"/></g>
+          <g transform="translate(1125 220)"><use class="ring-spin-rev ring-d2" href="#mol-cyclohexane"/></g>
+          <g transform="translate(1375 220)"><use class="ring-spin ring-d3" href="#mol-cyclohexane"/></g>
 
           <!-- Row y=440 -->
-          <g transform="translate(0 440)"><use class="ring-spin ring-d4" href="#mol-benzene"/></g>
-          <g transform="translate(250 440)"><use class="ring-spin-rev ring-d1" href="#mol-benzene"/></g>
-          <g transform="translate(500 440)"><use class="ring-spin ring-d2" href="#mol-benzene"/></g>
-          <g transform="translate(750 440)"><use class="ring-spin-rev ring-d3" href="#mol-benzene"/></g>
-          <g transform="translate(1000 440)"><use class="ring-spin ring-d5" href="#mol-benzene"/></g>
-          <g transform="translate(1250 440)"><use class="ring-spin-rev ring-d4" href="#mol-benzene"/></g>
-          <g transform="translate(1500 440)"><use class="ring-spin ring-d1" href="#mol-benzene"/></g>
+          <g transform="translate(0 440)"><use class="ring-spin ring-d4" href="#mol-cyclohexane"/></g>
+          <g transform="translate(250 440)"><use class="ring-spin-rev ring-d1" href="#mol-cyclohexane"/></g>
+          <g transform="translate(500 440)"><use class="ring-spin ring-d2" href="#mol-cyclohexane"/></g>
+          <g transform="translate(750 440)"><use class="ring-spin-rev ring-d3" href="#mol-cyclohexane"/></g>
+          <g transform="translate(1000 440)"><use class="ring-spin ring-d5" href="#mol-cyclohexane"/></g>
+          <g transform="translate(1250 440)"><use class="ring-spin-rev ring-d4" href="#mol-cyclohexane"/></g>
+          <g transform="translate(1500 440)"><use class="ring-spin ring-d1" href="#mol-cyclohexane"/></g>
 
           <!-- Row y=660 -->
-          <g transform="translate(125 660)"><use class="ring-spin-rev ring-d2" href="#mol-benzene"/></g>
-          <g transform="translate(375 660)"><use class="ring-spin ring-d5" href="#mol-benzene"/></g>
-          <g transform="translate(625 660)"><use class="ring-spin-rev ring-d1" href="#mol-benzene"/></g>
-          <g transform="translate(875 660)"><use class="ring-spin ring-d3" href="#mol-benzene"/></g>
-          <g transform="translate(1125 660)"><use class="ring-spin-rev ring-d4" href="#mol-benzene"/></g>
-          <g transform="translate(1375 660)"><use class="ring-spin ring-d2" href="#mol-benzene"/></g>
+          <g transform="translate(125 660)"><use class="ring-spin-rev ring-d2" href="#mol-cyclohexane"/></g>
+          <g transform="translate(375 660)"><use class="ring-spin ring-d5" href="#mol-cyclohexane"/></g>
+          <g transform="translate(625 660)"><use class="ring-spin-rev ring-d1" href="#mol-cyclohexane"/></g>
+          <g transform="translate(875 660)"><use class="ring-spin ring-d3" href="#mol-cyclohexane"/></g>
+          <g transform="translate(1125 660)"><use class="ring-spin-rev ring-d4" href="#mol-cyclohexane"/></g>
+          <g transform="translate(1375 660)"><use class="ring-spin ring-d2" href="#mol-cyclohexane"/></g>
 
           <!-- Row y=880 -->
-          <g transform="translate(0 880)"><use class="ring-spin ring-d5" href="#mol-benzene"/></g>
-          <g transform="translate(250 880)"><use class="ring-spin-rev ring-d3" href="#mol-benzene"/></g>
-          <g transform="translate(500 880)"><use class="ring-spin ring-d1" href="#mol-benzene"/></g>
-          <g transform="translate(750 880)"><use class="ring-spin-rev ring-d2" href="#mol-benzene"/></g>
-          <g transform="translate(1000 880)"><use class="ring-spin ring-d4" href="#mol-benzene"/></g>
-          <g transform="translate(1250 880)"><use class="ring-spin-rev ring-d5" href="#mol-benzene"/></g>
-          <g transform="translate(1500 880)"><use class="ring-spin ring-d3" href="#mol-benzene"/></g>
+          <g transform="translate(0 880)"><use class="ring-spin ring-d5" href="#mol-cyclohexane"/></g>
+          <g transform="translate(250 880)"><use class="ring-spin-rev ring-d3" href="#mol-cyclohexane"/></g>
+          <g transform="translate(500 880)"><use class="ring-spin ring-d1" href="#mol-cyclohexane"/></g>
+          <g transform="translate(750 880)"><use class="ring-spin-rev ring-d2" href="#mol-cyclohexane"/></g>
+          <g transform="translate(1000 880)"><use class="ring-spin ring-d4" href="#mol-cyclohexane"/></g>
+          <g transform="translate(1250 880)"><use class="ring-spin-rev ring-d5" href="#mol-cyclohexane"/></g>
+          <g transform="translate(1500 880)"><use class="ring-spin ring-d3" href="#mol-cyclohexane"/></g>
 
           <!-- Row y=1100 -->
-          <g transform="translate(125 1100)"><use class="ring-spin-rev ring-d4" href="#mol-benzene"/></g>
-          <g transform="translate(375 1100)"><use class="ring-spin ring-d2" href="#mol-benzene"/></g>
-          <g transform="translate(625 1100)"><use class="ring-spin-rev ring-d3" href="#mol-benzene"/></g>
-          <g transform="translate(875 1100)"><use class="ring-spin ring-d1" href="#mol-benzene"/></g>
-          <g transform="translate(1125 1100)"><use class="ring-spin-rev ring-d5" href="#mol-benzene"/></g>
-          <g transform="translate(1375 1100)"><use class="ring-spin ring-d4" href="#mol-benzene"/></g>
+          <g transform="translate(125 1100)"><use class="ring-spin-rev ring-d4" href="#mol-cyclohexane"/></g>
+          <g transform="translate(375 1100)"><use class="ring-spin ring-d2" href="#mol-cyclohexane"/></g>
+          <g transform="translate(625 1100)"><use class="ring-spin-rev ring-d3" href="#mol-cyclohexane"/></g>
+          <g transform="translate(875 1100)"><use class="ring-spin ring-d1" href="#mol-cyclohexane"/></g>
+          <g transform="translate(1125 1100)"><use class="ring-spin-rev ring-d5" href="#mol-cyclohexane"/></g>
+          <g transform="translate(1375 1100)"><use class="ring-spin ring-d4" href="#mol-cyclohexane"/></g>
         </g>
       </svg>
     </div>
