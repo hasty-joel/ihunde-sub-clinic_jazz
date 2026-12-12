@@ -67,48 +67,68 @@ main,
   pointer-events: none;
 }
 
-.molecular-layer {
-  position: absolute;
-  background-image: url("assets/benzene-tile.svg");
-  background-repeat: repeat;
+.molecular-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  opacity: 0.44;
+}
+
+.ring-spin,
+.ring-spin-rev {
+  transform-box: view-box;
+  transform-origin: 0 0;
   will-change: transform;
 }
 
-.molecular-layer-back {
-  top: 0;
-  left: 0;
-  width: calc(100% + 500px);
-  height: calc(100% + 440px);
-  background-size: 500px 440px;
-  opacity: 0.44;
-  animation: molecularDriftBack 34s linear infinite;
+.ring-spin {
+  animation: spinRing 26s linear infinite;
 }
 
-.molecular-layer-front {
-  top: -660px;
-  left: 0;
-  width: calc(100% + 750px);
-  height: calc(100% + 660px);
-  background-size: 750px 660px;
-  opacity: 0.24;
-  animation: molecularDriftFront 48s linear infinite;
+.ring-spin-rev {
+  animation: spinRingRev 30s linear infinite;
 }
 
-@keyframes molecularDriftBack {
+.ring-d1 {
+  animation-duration: 24s;
+  animation-delay: -3s;
+}
+
+.ring-d2 {
+  animation-duration: 28s;
+  animation-delay: -11s;
+}
+
+.ring-d3 {
+  animation-duration: 32s;
+  animation-delay: -19s;
+}
+
+.ring-d4 {
+  animation-duration: 26s;
+  animation-delay: -7s;
+}
+
+.ring-d5 {
+  animation-duration: 34s;
+  animation-delay: -15s;
+}
+
+@keyframes spinRing {
   from {
-    transform: translate3d(0, 0, 0);
+    transform: rotate(0deg);
   }
   to {
-    transform: translate3d(-500px, -440px, 0);
+    transform: rotate(360deg);
   }
 }
 
-@keyframes molecularDriftFront {
+@keyframes spinRingRev {
   from {
-    transform: translate3d(0, 0, 0);
+    transform: rotate(0deg);
   }
   to {
-    transform: translate3d(-750px, 660px, 0);
+    transform: rotate(-360deg);
   }
 }
 
@@ -2335,7 +2355,8 @@ h2 em {
     display: none;
   }
 
-  .molecular-layer {
+  .ring-spin,
+  .ring-spin-rev {
     animation: none !important;
   }
 }
