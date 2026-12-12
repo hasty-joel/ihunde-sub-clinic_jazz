@@ -29,7 +29,7 @@
 }
 
 html {
-  scroll-padding-top: 88px;
+  scroll-padding-top: 72px;
   overflow-x: clip;
 }
 
@@ -51,6 +51,65 @@ body {
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
+}
+
+main,
+.site-footer {
+  position: relative;
+  z-index: 2;
+}
+
+.molecular-bg {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.molecular-layer {
+  position: absolute;
+  background-image: url("assets/benzene-tile.svg");
+  background-repeat: repeat;
+  will-change: transform;
+}
+
+.molecular-layer-back {
+  top: 0;
+  left: 0;
+  width: calc(100% + 500px);
+  height: calc(100% + 440px);
+  background-size: 500px 440px;
+  opacity: 0.44;
+  animation: molecularDriftBack 34s linear infinite;
+}
+
+.molecular-layer-front {
+  top: -660px;
+  left: 0;
+  width: calc(100% + 750px);
+  height: calc(100% + 660px);
+  background-size: 750px 660px;
+  opacity: 0.24;
+  animation: molecularDriftFront 48s linear infinite;
+}
+
+@keyframes molecularDriftBack {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-500px, -440px, 0);
+  }
+}
+
+@keyframes molecularDriftFront {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-750px, 660px, 0);
+  }
 }
 
 img {
@@ -265,42 +324,65 @@ h2 em {
   cursor: pointer;
 }
 
-/* Header — Strict 3-Zone Contract */
+/* Header — Panoramic Banner Navbar + Sticky Sub-Navigation Tier Below */
 .site-header {
+  display: contents;
+}
+
+.header-banner {
+  position: relative;
+  z-index: 39;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: clamp(104px, 11.2vw, 168px);
+  overflow: hidden;
+  border-bottom: 1px solid rgba(111, 181, 232, 0.5);
+  background: linear-gradient(90deg, #cde7f7 0%, #d9eefb 50%, #e1f2fc 100%);
+}
+
+.header-banner-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+.header-banner-img {
+  display: block;
+  width: min(100%, 1520px);
+  height: 100%;
+  object-fit: contain;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 2%, #000 98%, transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0%, #000 2%, #000 98%, transparent 100%);
+}
+
+.header-subnav {
   position: sticky;
-  z-index: 40;
   top: 0;
+  z-index: 40;
   border-bottom: 1px solid #b5dcf7;
-  background: linear-gradient(90deg, rgba(235, 247, 255, 0.94) 0%, rgba(255, 255, 255, 0.96) 50%, rgba(228, 243, 255, 0.94) 100%);
+  background: linear-gradient(90deg, rgba(232, 246, 255, 0.94) 0%, rgba(255, 255, 255, 0.96) 50%, rgba(224, 242, 255, 0.94) 100%);
   backdrop-filter: blur(12px);
-  box-shadow: 0 12px 32px -6px rgba(8, 38, 74, 0.14), 0 4px 12px rgba(56, 163, 224, 0.12);
+  box-shadow: 0 12px 32px -6px rgba(8, 38, 74, 0.14), 0 4px 12px rgba(56, 163, 224, 0.14);
 }
 
 .header-inner {
   display: flex;
-  min-height: 74px;
+  min-height: 58px;
   align-items: center;
-  justify-content: space-between;
-  gap: 32px;
+  justify-content: center;
+  gap: 20px;
 }
 
-.brand {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
+.subnav-label {
+  display: none;
   color: var(--navy-deep);
-  font-size: 18px;
+  font-size: 14px;
   font-weight: 700;
-  letter-spacing: -0.02em;
-  white-space: nowrap;
-  flex-shrink: 0;
-}
-
-.brand-mark {
-  width: 42px;
-  height: 30px;
-  color: var(--accent);
-  flex-shrink: 0;
+  letter-spacing: 0.02em;
 }
 
 .navigation {
@@ -1871,7 +1953,7 @@ h2 em {
 
 @media (max-width: 960px) {
   html {
-    scroll-padding-top: 72px;
+    scroll-padding-top: 66px;
   }
 
   .container {
@@ -1882,9 +1964,19 @@ h2 em {
     padding-block: 64px;
   }
 
+  .header-banner {
+    height: clamp(82px, 14vw, 118px);
+  }
+
   .header-inner {
-    min-height: 62px;
+    min-height: 54px;
+    justify-content: space-between;
     gap: 16px;
+  }
+
+  .subnav-label {
+    display: inline-flex;
+    align-items: center;
   }
 
   .header-book-btn {
@@ -2035,18 +2127,12 @@ h2 em {
     padding-block: 48px;
   }
 
+  .header-banner {
+    height: clamp(62px, 15.5vw, 88px);
+  }
+
   .header-inner {
-    min-height: 58px;
-  }
-
-  .brand {
-    font-size: 16px;
-    gap: 8px;
-  }
-
-  .brand-mark {
-    width: 36px;
-    height: 26px;
+    min-height: 50px;
   }
 
   h1,
@@ -2247,6 +2333,10 @@ h2 em {
 
   .scroll-progress-bar {
     display: none;
+  }
+
+  .molecular-layer {
+    animation: none !important;
   }
 }
 

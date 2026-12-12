@@ -28,5 +28,12 @@ fs.cpSync(path.join(rootDir, "assets"), path.join(distDir, "assets"), {
   recursive: true,
 });
 
+const publicAssetsDir = path.join(rootDir, "public", "assets");
+if (fs.existsSync(publicAssetsDir)) {
+  fs.cpSync(publicAssetsDir, path.join(distDir, "assets"), {
+    recursive: true,
+  });
+}
+
 console.log("Static production bundle created in dist/");
 
